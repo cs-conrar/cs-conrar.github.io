@@ -1,54 +1,142 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-CA">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>conrar.com IT Consultant</title>
-    <style>
-        body {
-            padding: 20px; /* Adjust the value as needed */
-            font-family: Arial, sans-serif;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conrar | IT consulting in Brighton, Ontario</title>
+<meta name="description" content="Conner Saunders, IT consultant in Brighton, Ontario. Networks, servers, disaster recovery and IT planning. Remote anywhere, on site between Toronto and Kingston.">
+<link rel="canonical" href="https://conrar.com/">
+<meta property="og:title" content="Conrar | IT consulting in Brighton, Ontario">
+<meta property="og:description" content="Networks, servers, disaster recovery and IT planning. Remote anywhere, on site between Toronto and Kingston.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://conrar.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f1f1ee'/%3E%3Crect x='14' y='4' width='4' height='24' fill='%23e8500a'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Conrar",
+  "description": "IT consulting: networking and security, servers, disaster recovery, IT strategy and planning.",
+  "url": "https://conrar.com/",
+  "telephone": "+1-905-999-6620",
+  "email": "csaunders@conrar.com",
+  "founder": { "@type": "Person", "name": "Conner Saunders" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Brighton", "addressRegion": "ON", "addressCountry": "CA" },
+  "areaServed": ["Toronto", "Oshawa", "Peterborough", "Brighton", "Belleville", "Kingston"]
+}
+</script>
+<style>
+:root { color-scheme: light; --paper: #f1f1ee; --ink: #1b1b1a; --soft: #5c5c58; --line: #c9c9c4; --orange: #e8500a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+header, main, footer { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-color: var(--orange); text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+p { margin: 0 0 1em; max-width: 34em; }
+
+header { padding-top: 28px; font-weight: bold; }
+h1 { font-size: clamp(36px, 6.4vw, 64px); line-height: 1.05; letter-spacing: -.025em; margin: clamp(48px, 9vw, 104px) 0 24px; max-width: 12em; }
+h2 { font-size: 24px; line-height: 1.2; letter-spacing: -.01em; margin: 0; }
+.lead { font-size: clamp(19px, 2.4vw, 23px); line-height: 1.45; max-width: 30em; }
+.reach { display: flex; flex-wrap: wrap; gap: 4px 32px; margin-top: 28px; font-size: 20px; font-weight: bold; }
+.reach a { padding: 8px 0; }
+
+/* The dial: towns sit at their real west-to-east positions (longitude). */
+figure { margin: clamp(48px, 8vw, 88px) 0; }
+.dial { position: relative; height: 132px; margin: 0 34px; }
+.scale { position: absolute; top: 50px; height: 32px; left: 0; right: 0; border-right: 2px solid var(--ink);
+  background: repeating-linear-gradient(90deg, var(--ink) 0 1px, transparent 1px 2.5%) 0 100% / 100% 14px no-repeat; }
+.scale::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--ink); }
+.dial span { position: absolute; transform: translateX(-50%); font-size: 15px; line-height: 20px; white-space: nowrap; }
+.up { top: 22px; } .down { top: 92px; }
+.dial i { position: absolute; top: 50px; height: 32px; width: 2px; margin-left: -1px; background: var(--ink); }
+.dial .home { top: 0; height: 90px; width: 4px; margin-left: -2px; background: var(--orange); }
+.dial .here { font-weight: bold; }
+figcaption { color: var(--soft); font-size: 16px; margin-top: 8px; }
+
+section { border-top: 1px solid var(--line); padding: 36px 0 44px; display: grid; grid-template-columns: 1fr 2fr; gap: 20px 40px; }
+dl { margin: 0; }
+dt { font-weight: bold; }
+dd { margin: 0 0 22px; color: var(--soft); max-width: 34em; }
+dd:last-child, section p:last-child { margin-bottom: 0; }
+blockquote { margin: 28px 0 0; }
+cite { font-style: normal; color: var(--soft); }
+.contact a { display: inline-block; font-size: clamp(22px, 3.6vw, 32px); font-weight: bold; letter-spacing: -.01em; padding: 6px 0; }
+footer { color: var(--soft); font-size: 16px; padding-bottom: 48px; }
+
+@media (max-width: 680px) {
+  section { grid-template-columns: 1fr; }
+  .dial span { font-size: 14px; }
+  .scale { background-size: 100% 10px; background-image: repeating-linear-gradient(90deg, var(--ink) 0 1px, transparent 1px 5%); }
+  .dial .home { top: 42px; height: 48px; }
+  /* Peterborough moves up a row so it clears Belleville */
+  .dial span.far { top: 0; }
+  .dial i.far { top: 24px; height: 58px; }
+}
+</style>
 </head>
-
 <body>
-    <header>
-        <h1>Welcome to conrar.com - IT Consulting</h1>
-	<h2>Providing tailored IT consulting services to help your business grow and thrive</h2>
-        <aside>This website is intentionally sparse and simple.</aside>
-    </header>
-        
-        <h2>Why would an IT Consultant have such a boring website?</h2>
-        
-        <p>Websites are increasingly complex. They take a lot of time to make and aren't very accessible.</p>
-	<p>By intentionally using a simple website, you get to the information faster.</p>
-	<p>And truthfully, I'm not much of a web designer</p>
 
-	<h2>Here are the things I actually spend time and energy on:</h2>
-        <ul>
-            <li>Logical and Physical Networking and Security: Firewalls, Routers, Switches</li>
-            <li>Server Management, Maintenance and Hardening: Linux and Windows</li>
-            <li>Disaster Recovery and Business Continuity</li>
-            <li>IT Strategy and Planning</li>
-            <li>And many other things, just ask and I will do my best to assist.</li>
-        </ul>
-        
-        <h3>Supporting you anywhere in the world, remotely</h3>
-        
-        <p>And if you happen to be in the Toronto/Kingston corridor; I can assist on site as well</p>
-        
-        <h2>Please feel free to contact me with any questions or needs</h2>
-	<p>Conner Saunders: </p> 
-	<a href="mailto:csaunders@conrar.com"><p>csaunders@conrar.com</p></a>
-	<a href="tel:9059996620"><p>(905)-999-6620</p></a>
-        
-	<footer>
-		<p>Operating from Brighton, Ontario, Canada. And happily supporting Toronto, Oshawa, Belleville, Kingston, Peterborough and anywhere in between.</p>
-	</footer>
-        <blockquote cite="https://www.vitsoe.com/us/about/good-design">"Good design is as little design as possible."<br>
-            - Dieter Rams
-        </blockquote>
-    
+<header>Conrar</header>
+
+<main>
+  <h1>IT consulting from Brighton, Ontario</h1>
+  <p class="lead">I'm Conner Saunders. I look after networks, servers and disaster recovery for businesses. I work remotely with clients anywhere, and on site between Toronto and Kingston.</p>
+  <div class="reach">
+    <a href="tel:+19059996620">905-999-6620</a>
+    <a href="mailto:csaunders@conrar.com">csaunders@conrar.com</a>
+  </div>
+
+  <figure>
+    <div class="dial" role="img" aria-label="On-site area from west to east: Toronto, Oshawa, Peterborough, Brighton, Belleville, Kingston. Conrar is based in Brighton.">
+      <div class="scale"></div>
+      <span class="up" style="left:0">Toronto</span>
+      <i style="left:18%"></i><span class="down" style="left:18%">Oshawa</span>
+      <i class="far" style="left:36.7%"></i><span class="up far" style="left:36.7%">Peterborough</span>
+      <i class="home" style="left:56.7%"></i><span class="down here" style="left:56.7%">Brighton</span>
+      <i style="left:69.2%"></i><span class="up" style="left:69.2%">Belleville</span>
+      <span class="down" style="left:100%">Kingston</span>
+    </div>
+    <figcaption>On site in any of these places, and anywhere in between.</figcaption>
+  </figure>
+
+  <section>
+    <h2>What I do</h2>
+    <dl>
+      <dt>Networking and security</dt>
+      <dd>Firewalls, routers and switches, from the physical wiring to the settings.</dd>
+      <dt>Servers</dt>
+      <dd>Managing, maintaining and hardening Linux and Windows servers.</dd>
+      <dt>Disaster recovery and business continuity</dt>
+      <dd>Planning for the day something fails, so you can keep working.</dd>
+      <dt>IT strategy and planning</dt>
+      <dd>Deciding what your business needs next, and what it doesn't.</dd>
+      <dt>Something else?</dt>
+      <dd>Just ask, and I will do my best to assist.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Why such a simple website?</h2>
+    <div>
+      <p>Websites are increasingly complex. They take a lot of time to make and aren't very accessible. Keeping this one simple gets you to the information faster.</p>
+      <blockquote cite="https://www.vitsoe.com/us/about/good-design">
+        <p>“Good design is as little design as possible.”<br><cite>Dieter Rams</cite></p>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Questions? Get in touch.</h2>
+    <div>
+      <a href="tel:+19059996620">905-999-6620</a><br>
+      <a href="mailto:csaunders@conrar.com">csaunders@conrar.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>Conrar, Brighton, Ontario, Canada</footer>
+
 </body>
 </html>
