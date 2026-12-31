@@ -46,7 +46,7 @@ section { padding: clamp(44px, 6vw, 72px) 0; border-top: 1px solid #d5d6bd; }
 .asks b { display: block; font-size: 21px; line-height: 1.3; }
 .asks span { color: var(--soft); text-decoration: underline; }
 .asks a:hover b { text-decoration: underline; text-decoration-color: var(--lime); text-decoration-thickness: 3px; }
-.when { color: var(--soft); } .when b { color: var(--ink); }
+.when { background: var(--lime); padding: 14px 18px; border-radius: 4px; margin-top: 24px; }
 blockquote { margin: 0; } cite { font-style: normal; color: var(--soft); }
 .big { font-size: clamp(25px, 4.6vw, 44px); font-weight: bold; letter-spacing: -.02em; line-height: 1.5; margin: 28px 0 0; max-width: none; }
 .cta { background: var(--lime); border: 0; }
