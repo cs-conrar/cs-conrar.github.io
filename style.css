@@ -1,7 +1,7 @@
 /* Conrar IT Solutions: one stylesheet for all four pages */
 :root { color-scheme: light; --olive: #5d6943; --lime: #9dcb3b; --gold: #9fa04d; --cream: #ececd6; --ink: #2b311e; --soft: #4f5838; }
 * { box-sizing: border-box; }
-html { scroll-padding-top: 16px; }
+html { scroll-padding-top: 90px; }
 body { margin: 0; background: var(--cream); color: var(--ink); font: 18px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 a { color: inherit; text-underline-offset: 4px; }
@@ -16,12 +16,14 @@ h2 { font-size: clamp(25px, 3vw, 34px); margin-bottom: 24px; max-width: 18em; }
 .lead { font-size: clamp(19px, 2.1vw, 22px); line-height: 1.45; max-width: 30em; }
 
 /* Header */
-header { background: #fff; }
+header { background: #fff; position: sticky; top: 0; z-index: 1; border-bottom: 1px solid #d5d6bd; }
 header img, footer img { display: block; width: 330px; max-width: 100%; height: auto; }
 header .wrap { display: flex; align-items: center; gap: 8px 28px; padding-top: 18px; padding-bottom: 18px; }
 header a { text-decoration: none; padding: 8px 0; }
 header a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--lime); text-decoration-thickness: 3px; }
-.tel { font-weight: bold; }
+.now { display: flex; gap: 10px; }
+.now .btn { padding: 9px 16px; }
+.now .btn:hover { text-decoration: none; }
 nav { display: flex; gap: 24px; margin-left: auto; }
 
 /* Buttons */
@@ -59,15 +61,22 @@ footer p { margin: 0; line-height: 1.9; }
   .hero, .split, .asks { grid-template-columns: 1fr; }
   .hero { gap: 36px; padding-top: 24px; }
   .hero svg { max-width: 420px; }
+}
+/* Narrower screens: menu drops to a second row */
+@media (max-width: 1040px) {
+  html { scroll-padding-top: 130px; }
   header .wrap { flex-wrap: wrap; padding-top: 12px; padding-bottom: 8px; }
-  .tel { margin-left: auto; }
+  header img { width: 270px; }
+  .now { margin-left: auto; }
   nav { order: 3; width: 100%; margin: 0; }
 }
 /* Phones: Call and Email stay within thumb reach */
-@media (max-width: 560px) {
+@media (max-width: 640px) {
   body { padding-bottom: 60px; background: var(--ink); }
   main { background: var(--cream); }
-  .tel { display: none; }
+  html { scroll-padding-top: 16px; }
+  header { position: static; }
+  .now { display: none; }
   .bar { display: flex; position: fixed; inset: auto 0 0; background: var(--ink); color: #fff; }
   .bar a { flex: 1; text-align: center; font-weight: bold; text-decoration: none; padding: 16px 0; }
   .bar a + a { border-left: 1px solid var(--olive); }
